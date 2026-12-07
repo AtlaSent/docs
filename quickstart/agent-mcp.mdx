@@ -4,6 +4,26 @@ description: "Put AtlaSent between an agent tool request and a consequential eff
 ---
 {/* Generated from the Atlasent docs source (site/quickstart/agent-mcp.mdx). Do not edit here: this file is overwritten on every publish. */}
 
+## Start free, without an account
+
+Choose the experience you actually want:
+
+- **Explore the authorization interface:** run the public MCP server in its local mode. It is a heuristic demo, not a blocking proxy and not an organizational permit issuer. Use the configuration below with an MCP-compatible host.
+- **Block a routed tool call on your own computer:** follow [MCP Gate](https://github.com/AtlaSent/atlasent-mcp-server/tree/main/packages/mcp-gate). It starts deny-by-default and needs explicit local operator policy. Start with the bundled synthetic server, not a production-connected agent.
+- **Configure organizational authorization:** use the hosted integration below with a scoped test key; verify the gate and separately observe the effect. Local rule editing is not independent organizational approval.
+
+For Claude Code, the MCP server discovery experience is:
+
+```bash
+claude mcp add atlasent -e ATLASENT_MODE=local -- npx -y @atlasent/mcp-server
+````
+
+For other clients, use the [MCP server setup reference](/integrations/mcp-server). Installing the package may require network access. The local evaluator is not a substitute for the Gate. A Gate can block only calls that actually pass through it; do not expose the same credentials or direct execution path to the agent and assume the proxy covers them.
+
+## When organizational deployment matters
+
+The free Gate is a practical local control. Enterprise is designed for a different accountability boundary: the organization owns authority, policy, delegation and independent approvals; a configured gate verifies the exact request before execution; evidence and coverage records support oversight across the agreed execution paths. Connecting an MCP server alone does not install this operating layer. A hosted key alone does not prove it either. Discuss the required integration and acceptance scope with AtlaSent before connecting consequential production tools.
+
 ## 1. Keep the actors distinct
 
 AtlaSent distinguishes the organization, initiating human where applicable, agent/workload identity, and downstream executor. A human login does not silently become the agent's identity or authority.

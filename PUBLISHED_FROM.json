@@ -1,6 +1,6 @@
 {
   "source": "Atlasent/atlasent-docs:site",
-  "source_sha": "48a3f29ac670ae24a0fe7184806a9d043635f80f",
+  "source_sha": "351bda8ebdfd20ddae9e704e22100cf5872e6599",
   "files": {
     ".mintignore": "a6bc5177f7ee4a9ca39ac0a5bcdefae92d73c28e3a0382625ea4796a7f186a51",
     "ai-agent-governance.mdx": "768d3ca39973c523386f0e5433afeda8522b10009645d5ae8e6cb4fdb256586b",
@@ -58,7 +58,7 @@
     "guides/sso-setup.md": "745b5ba2229896f9ecccb6f0d1b476404e675bb4f2ebee87ee153feb16d0560c",
     "guides/v1-pilot-migration.mdx": "50c57915f61bc0e1a2decfb139c1694160c7efc8aa6d08b68cc07f1f4f4683ff",
     "guides/webhooks.mdx": "6094a67114537793a759767fb779f0f1657ec64badc57b0f420be3bab0f328d5",
-    "index.mdx": "241476d57d837ca187588b2d98e5c24a4db3c4de77ed1a5166c77f099b016d6f",
+    "index.mdx": "beecec9d25d5ee1b5a06b32c26a45b98073dd0b390d19183411a09507d79704e",
     "integrations/github-action.mdx": "7f7da15a8d43137ff2e41c49fc8b7a74bdcdc6a3eef5a6298981a99bb686690c",
     "integrations/github-app.mdx": "460ac5d3a637d0dbc3f4e937b7208d2ae19dc232c2c23533f1169b674e702712",
     "integrations/langchain.mdx": "196411a70b0a9f5eb252c241163ebb67ba791141a1437c8d17fde99521c59100",
@@ -74,7 +74,7 @@
     "production-change-gate-assessment.mdx": "989560c7ec41103df648be908f94f4d653b8701e15cc06e16be2f244b32d3f73",
     "protected-actions.mdx": "c8f49b0ff493ddfd128053a804c53fbd989743288d50721a9a9814907593f735",
     "quickstart/account-and-billing.mdx": "9aadad81cce085d34c4901b3e66cd65951bee445777afb10eb032077f1e4efdd",
-    "quickstart/agent-mcp.mdx": "ad67a4efc865f7c72fb7b00e71de2098ad0246990bf7e804b2c4a10b2071e7e9",
+    "quickstart/agent-mcp.mdx": "bea0d12b696e919847c5c4be478ab25011b433bcb6819666b97d3ba26098e8e4",
     "quickstart/api-key.mdx": "0a1bdbfbbd32974ffb67a0d042532c4e76c578b36bbceddfe47484de85350fc4",
     "quickstart/audit-export.mdx": "41ecdf47e9b57ae5a79a763e56bfc229e6511a09d44296a18a2d034be1f09072",
     "quickstart/choose-your-path.mdx": "9a76f5140219f960c9afe705031fe9f1b86e0e368ddc61445b60c19c88dac883",

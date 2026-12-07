@@ -55,6 +55,30 @@ An approval decision is not proof that the action ran. AtlaSent verifies the per
 
 These educational checks do not establish organizational authority, certify controls, or enforce a real action. When ready, [create an organization workspace](https://console.atlasent.io/auth/sign-up?utm_source=docs&utm_medium=docs), configure your own policies, and validate the actual execution path in a test environment. Paid deployment capabilities depend on the selected plan and verified setup.
 
+## Community, Cloud and Enterprise serve different needs
+
+| Product layer | What it provides | Boundary |
+| --- | --- | --- |
+| Community | Open developer tooling, examples, policy templates, local Gate blocking and independent verification utilities. | A local rule or demonstration does not establish organizational authority or coverage of other execution paths. |
+| Cloud | Hosted evaluation, scoped integration keys and decision evidence according to the selected plan. | A hosted decision is not native execution proof. Confirm supported plan, identity, policy and gate configuration. |
+| Enterprise | An organizational authority and assurance operating layer: verified identities and delegation, independently governed policies and approvals, managed execution boundaries, coverage, evidence lineage, oversight and implementation support. | The agreed deployment scope and verified acceptance determine which protections are active. |
+
+The free tools are useful in their own right. Enterprise is not simply more API calls or a larger local policy file. It is how an organization establishes, operates and demonstrates authority across its consequential actions. [Explore Enterprise](/ai-agent-governance) or [discuss an implementation](https://cal.com/atlasent/discovery).
+
+## Choose a free developer starting point
+
+| Goal | Start here | What you can verify |
+| --- | --- | --- |
+| Connect an AI agent | [MCP server and Gate](https://github.com/AtlaSent/atlasent-mcp-server) | Local tool discovery, and separately, deny-by-default blocking through the Gate. |
+| Integrate application code | [Python and TypeScript SDKs](https://github.com/AtlaSent/atlasent-sdk) | Client integration with a test authorization boundary; hosted evaluation needs a scoped key. |
+| Learn by doing | [Runnable examples](https://github.com/AtlaSent/atlasent-examples) | Start with fictional or offline scenarios before a hosted test. |
+| Write authorization policies | [Community policy library](https://github.com/AtlaSent/atlasent-policies) | Validate and test sample rules locally before reviewing a publish plan. |
+| Verify evidence | [Independent verifier](https://github.com/AtlaSent/atlasent-verify) and [public trust material](https://github.com/AtlaSent/atlasent-keys) | Verify supported evidence properties and appropriate trust material; not unobserved native effects. |
+| Protect CI/CD | [GitHub Action](https://github.com/AtlaSent/atlasent-action) | Start with a read-only change review; configure a test gate and verified workload before protecting deployment. |
+| Understand the contracts | [Public documentation](https://docs.atlasent.io) | Find quickstarts, limits, integration requirements and troubleshooting. |
+
+For agents, begin with the [MCP quickstart](/quickstart/agent-mcp). Installing a client or finding a tool is not evidence that a consequential action is protected. Each repository links its own supported release and tests. Do not treat a source checkout or a simulation as acceptance of a deployed integration.
+
 ## For engineers
 
 AtlaSent provides **authorization for consequential computational actions** across high-risk execution domains: CI/CD production deployments, financial close and approval controls, and AI agent execution.
