@@ -4,7 +4,7 @@ description: "Gate production deploys on an AtlaSent permit."
 ---
 {/* Generated from the Atlasent docs source (site/integrations/github-action.mdx). Do not edit here: this file is overwritten on every publish. */}
 
-`Atlasent/atlasent-action` is a GitHub Action that calls `/v1-evaluate` before your deploy step and fails the job if the action isn't permitted.
+`AtlaSent/atlasent-action` is a GitHub Action that calls `/v1-evaluate` before your deploy step and fails the job if the action isn't permitted.
 
 ## Minimal usage
 
@@ -17,7 +17,7 @@ jobs:
 
       - name: AtlaSent gate
         id: gate
-        uses: Atlasent/atlasent-action@v1
+        uses: AtlaSent/atlasent-action@v1
         env:
           ATLASENT_API_KEY: ${{ secrets.ATLASENT_API_KEY }}
           ATLASENT_BASE_URL: ${{ secrets.ATLASENT_BASE_URL }}
@@ -85,7 +85,7 @@ before the protected step, in a later job:
       execution_hash: ${{ steps.gate.outputs.execution-hash }}
     steps:
       - id: gate
-        uses: Atlasent/atlasent-action@v1
+        uses: AtlaSent/atlasent-action@v1
         env:
           ATLASENT_API_KEY: ${{ secrets.ATLASENT_API_KEY }}
           ATLASENT_BASE_URL: ${{ secrets.ATLASENT_BASE_URL }}
@@ -103,7 +103,7 @@ before the protected step, in a later job:
       id-token: write
     steps:
       - id: verify
-        uses: Atlasent/atlasent-action@v1
+        uses: AtlaSent/atlasent-action@v1
         env:
           ATLASENT_API_KEY: ${{ secrets.ATLASENT_API_KEY }}
           ATLASENT_BASE_URL: ${{ secrets.ATLASENT_BASE_URL }}
@@ -142,7 +142,7 @@ the step polls for a human resolution in the AtlaSent Console, bounded by
 ```yaml
       - name: AtlaSent gate (wait for approval)
         id: gate
-        uses: Atlasent/atlasent-action@v1
+        uses: AtlaSent/atlasent-action@v1
         env:
           ATLASENT_API_KEY: ${{ secrets.ATLASENT_API_KEY }}
           ATLASENT_BASE_URL: ${{ secrets.ATLASENT_BASE_URL }}
@@ -176,7 +176,7 @@ wait short.
 | `verify-outcome` | Coarse verification outcome (`verified` / `mismatch` / `expired` / `revoked` / `replay_blocked` / `invalid`). |
 | `verify-error-code` | Precise runtime verify error code when verification failed (e.g. `PAYLOAD_MISMATCH`, `PERMIT_EXPIRED`). |
 
-This is a curated subset of the commonly-used outputs. See [`action.yml`](https://github.com/Atlasent/atlasent-action/blob/main/action.yml) for the complete list of supported inputs and outputs.
+This is a curated subset of the commonly-used outputs. See [`action.yml`](https://github.com/AtlaSent/atlasent-action/blob/main/action.yml) for the complete list of supported inputs and outputs.
 
 ## Fail-closed
 

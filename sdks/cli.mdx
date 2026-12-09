@@ -21,7 +21,7 @@ access**, using the same rule engine the runtime uses. `plan`, `pull`, and
 <Note>
   The CLI is **not published to npm.** `npm install -g @atlasent/cli`
   returns a 404; don't use it. The CLI ships as one bundled file in the
-  public [Atlasent/atlasent-policies](https://github.com/Atlasent/atlasent-policies)
+  public [AtlaSent/atlasent-policies](https://github.com/AtlaSent/atlasent-policies)
   repository.
 </Note>
 
@@ -29,12 +29,12 @@ Nothing to install beyond Node 20 or later. Run it straight from the public
 repository, pinned to a release tag for reproducible runs:
 
 ```sh
-npx github:Atlasent/atlasent-policies#v1 --help
-npx github:Atlasent/atlasent-policies#v1 validate policies
+npx github:AtlaSent/atlasent-policies#v1 --help
+npx github:AtlaSent/atlasent-policies#v1 validate policies
 ```
 
 The examples below write `atlasent-policy` for short; substitute
-`npx github:Atlasent/atlasent-policies#v1`.
+`npx github:AtlaSent/atlasent-policies#v1`.
 
 ## Configuration
 
@@ -63,7 +63,7 @@ One file per action type. `rules` is the same rule object the runtime
 evaluates:
 
 ```yaml
-# yaml-language-server: $schema=https://raw.githubusercontent.com/Atlasent/atlasent-policies/main/schema/policy.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/AtlaSent/atlasent-policies/main/schema/policy.schema.json
 action_type: production.deploy
 description: Two approvals, business hours only.
 rules:
@@ -119,7 +119,7 @@ The public repository also ships a GitHub Action that runs `plan` on pull
 requests and `apply` on merge:
 
 ```yaml
-- uses: Atlasent/atlasent-policies/actions/policy@v1
+- uses: AtlaSent/atlasent-policies/actions/policy@v1
   with:
     mode: plan                     # or: check (offline), apply
     api_key: ${{ secrets.ATLASENT_POLICY_READ_KEY }}
@@ -131,8 +131,8 @@ Or run the offline checks directly:
 - uses: actions/setup-node@v4
   with:
     node-version: '20'
-- run: npx --yes github:Atlasent/atlasent-policies#v1 validate policies
-- run: npx --yes github:Atlasent/atlasent-policies#v1 test policies
+- run: npx --yes github:AtlaSent/atlasent-policies#v1 validate policies
+- run: npx --yes github:AtlaSent/atlasent-policies#v1 test policies
 ```
 
 Use two keys: a `policy:read` key for pull-request plans and a
@@ -149,6 +149,6 @@ Use two keys: a `policy:read` key for pull-request plans and a
 
 ## Source
 
-[Atlasent/atlasent-policies](https://github.com/Atlasent/atlasent-policies)
+[AtlaSent/atlasent-policies](https://github.com/AtlaSent/atlasent-policies)
 holds the CLI source (Apache-2.0), starter policies with test suites, the
 policy JSON Schema, and the GitHub Action.

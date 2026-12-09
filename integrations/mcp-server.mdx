@@ -7,8 +7,8 @@ description: "Authorize-before-execute for any MCP-compatible AI agent: evaluate
 `@atlasent/mcp-server` brings AtlaSent authorization to agents that speak the [Model Context Protocol](https://modelcontextprotocol.io): Claude Desktop, Claude Code, Cursor, Windsurf, or your own MCP host. The agent asks AtlaSent before a consequential action, receives a Decision, and on `allow` gets a bounded Permit that must pass verification before the side effect runs.
 
 - npm: [`@atlasent/mcp-server`](https://www.npmjs.com/package/@atlasent/mcp-server) (see npm for the current release)
-- MCP Registry: `io.github.Atlasent/mcp-server`
-- Source: [Atlasent/atlasent-mcp-server](https://github.com/Atlasent/atlasent-mcp-server) (Apache-2.0)
+- MCP Registry: `io.github.AtlaSent/mcp-server`
+- Source: [AtlaSent/atlasent-mcp-server](https://github.com/AtlaSent/atlasent-mcp-server) (Apache-2.0)
 
 ## How it works
 
@@ -87,7 +87,7 @@ Use the same `mcpServers` block:
 - **Cursor:** `.cursor/mcp.json` in the project, or `~/.cursor/mcp.json` globally.
 - **Windsurf:** `~/.codeium/windsurf/mcp_config.json`.
 
-Any other MCP host works the same way: command `npx`, arguments `["-y", "@atlasent/mcp-server"]`, and the same environment variables. Registry-aware hosts can install it directly as `io.github.Atlasent/mcp-server`.
+Any other MCP host works the same way: command `npx`, arguments `["-y", "@atlasent/mcp-server"]`, and the same environment variables. Registry-aware hosts can install it directly as `io.github.AtlaSent/mcp-server`.
 
 ### Streamable HTTP transport
 
@@ -104,7 +104,7 @@ By default it listens on `http://127.0.0.1:3333/mcp`. `ATLASENT_MCP_HTTP_HOST`, 
 A separate, local-only Claude Code plugin makes destructive and shipping commands (for example `DROP TABLE`, `terraform destroy`, `git push --force`, production deploys) wait for a person at the keyboard. It needs no account.
 
 ```text
-/plugin marketplace add Atlasent/atlasent-mcp-server
+/plugin marketplace add AtlaSent/atlasent-mcp-server
 /plugin install atlasent-guard@atlasent
 ```
 
