@@ -6,24 +6,24 @@ mode: "wide"
 ---
 {/* Generated from the Atlasent docs source (site/index.mdx). Do not edit here: this file is overwritten on every publish. */}
 
-**AtlaSent controls consequential actions before they happen.**
+**AtlaSent is authorization infrastructure for consequential actions, grounded in organizational authority.** Our mission is to bind consequential action to authority.
 
-Before a production change ships, access is granted, sensitive data leaves, or an AI agent changes a real system, your system asks AtlaSent whether the organization authorized that exact action. If it did not, the action waits for approval or is refused. Every decision leaves a signed record your auditor can check without trusting us.
+Before a production change ships, access is granted, sensitive data leaves, or an AI agent changes a real system, your system asks AtlaSent whether the organization authorized that exact action. If it did not, the action waits for approval or is refused. Supported signed decision records can be independently checked according to the applicable verification contract.
 
-AtlaSent sells two Enterprise products:
+Two practical Enterprise starting points use the same AtlaSent organizational authority foundation:
 
 - **Production Change Protection.** AtlaSent stops risky changes to production unless someone approved them, and gives you proof for your auditor.
 - **AI Action Protection.** An agent's tool access is not permission to act. AtlaSent gates the consequential tool call, keeps the agent's provenance, and holds for a person when your rules require one. It is offered through a design partner program.
 
-AtlaSent Enterprise adds the operating layer on top of both: a portfolio of protected actions, honest coverage of every execution path, identity and administration, separation of duties, findings, evidence, and implementation support. Developers can start free with the open tools, SDKs, API and MCP server, then move to the separate self-service cloud plans.
+AtlaSent Enterprise provides the organizational operating layer for these workflows: a portfolio of protected actions, honest coverage of every execution path, identity and administration, separation of duties, findings, evidence, and implementation support. Developers can start free with the open tools, SDKs, API and MCP server, then move to the separate self-service cloud plans.
 
 Under the hood, AtlaSent is authorization infrastructure for consequential actions by people, software, and AI. The rest of this documentation uses that architecture vocabulary (organizational authority, authorization, permit, verification, evidence) where it is the precise term.
 
 The most common starting point is production changes:
 
 1. **Add one step** to your deploy pipeline, or connect it to your AI agent.
-2. **Risky changes wait** for a person to approve them. Everything else runs as normal.
-3. **Every change gets a signed receipt** your auditor can check, without trusting us.
+2. **Actions follow the configured authorization rules.** A hold requires the specified approval; refusals and invalid permits do not pass a correctly configured gate.
+3. **Inspect supported decision evidence** and verify recorded properties using the appropriate verification tool.
 
 An approval decision is not proof that the action ran. AtlaSent verifies the permit where the action executes and records what happened only when it is actually observed or reported.
 

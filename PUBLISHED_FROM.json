@@ -1,6 +1,6 @@
 {
   "source": "Atlasent/atlasent-docs:site",
-  "source_sha": "0be05bb6f7383781c8f5128dabdee5396be135c0",
+  "source_sha": "308a118a2baa23078c0c201768fbf0d5eca03971",
   "files": {
     ".mintignore": "a6bc5177f7ee4a9ca39ac0a5bcdefae92d73c28e3a0382625ea4796a7f186a51",
     "ai-agent-governance.mdx": "768d3ca39973c523386f0e5433afeda8522b10009645d5ae8e6cb4fdb256586b",
@@ -58,7 +58,7 @@
     "guides/sso-setup.md": "745b5ba2229896f9ecccb6f0d1b476404e675bb4f2ebee87ee153feb16d0560c",
     "guides/v1-pilot-migration.mdx": "50c57915f61bc0e1a2decfb139c1694160c7efc8aa6d08b68cc07f1f4f4683ff",
     "guides/webhooks.mdx": "6094a67114537793a759767fb779f0f1657ec64badc57b0f420be3bab0f328d5",
-    "index.mdx": "6e0a6fddcd296c030eb64f7c38f1f5ca648d98723e07451c6947ba31d62ff3e9",
+    "index.mdx": "916d336906c9ce6c0cb09c10dc4c590f4cbc20f97b666d7f3a8d9c80125244a3",
     "integrations/github-action.mdx": "25a808181fb70283d0ca9a225d5a8107341bd8f3e3abfe5db56da49dc9dc5447",
     "integrations/github-app.mdx": "460ac5d3a637d0dbc3f4e937b7208d2ae19dc232c2c23533f1169b674e702712",
     "integrations/langchain.mdx": "c9440a61cc8959ebdf8face4dc3853e21132ddc6dcd184af9db52960cf5b6867",
